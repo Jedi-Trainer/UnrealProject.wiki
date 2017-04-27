@@ -40,7 +40,7 @@
 
 ## C++ Classes ##
 
-* RequestHandler
+* [RequestHandler](https://github.com/Jedi-Trainer/UnrealProject/wiki/RequestHandler)
 * CylinderComponent
 * JediTrainerGameInstance
 * LightsaberControllerComponent
