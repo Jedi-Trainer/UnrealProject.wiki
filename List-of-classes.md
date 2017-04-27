@@ -42,7 +42,7 @@
 
 * [RequestHandler](https://github.com/Jedi-Trainer/UnrealProject/wiki/RequestHandler)
 * [CylinderComponent](https://github.com/Jedi-Trainer/UnrealProject/wiki/CylinderComponent)
-* JediTrainerGameInstance
+* [JediTrainerGameInstance](https://github.com/Jedi-Trainer/UnrealProject/wiki/JediTrainerGameInstance)
 * LightsaberControllerComponent
 * PlayerControllerComponent
 * PlayerControllerManagerComponent
