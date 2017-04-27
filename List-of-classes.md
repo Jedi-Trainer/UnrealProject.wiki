@@ -41,7 +41,7 @@
 ## C++ Classes ##
 
 * [RequestHandler](https://github.com/Jedi-Trainer/UnrealProject/wiki/RequestHandler)
-* CylinderComponent
+* [CylinderComponent](https://github.com/Jedi-Trainer/UnrealProject/wiki/CylinderComponent)
 * JediTrainerGameInstance
 * LightsaberControllerComponent
 * PlayerControllerComponent
