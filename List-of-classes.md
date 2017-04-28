@@ -29,8 +29,8 @@
 
 ### EndGame ###
 
-* 3DEndGameMenu
-* EndGameMenuWidget
+* [3DEndGameMenu](https://github.com/Jedi-Trainer/UnrealProject/wiki/3DEndGameMenuWidget)
+* [EndGameMenuWidget](https://github.com/Jedi-Trainer/UnrealProject/wiki/EndGameMenuWidget)
 
 #### Keyboard ####
 
