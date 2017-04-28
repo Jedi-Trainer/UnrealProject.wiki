@@ -7,7 +7,7 @@ EndGameMenuWidget is the menu that is shown to the player after they die. It con
 
 ## Menu Sections
 
-###Main
+### Main
 #### Save Score
 
 #### Toggle Button
@@ -15,3 +15,5 @@ EndGameMenuWidget is the menu that is shown to the player after they die. It con
 #### Restart
 
 #### Quit to Main Menu
+
+### Save
