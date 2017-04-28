@@ -34,8 +34,8 @@
 
 #### Keyboard ####
 
-* Keyboard
-* KeyboardWB
+* [3DKeyboard](https://github.com/Jedi-Trainer/UnrealProject/wiki/3DKeyboard)
+* [KeyboardWidget](https://github.com/Jedi-Trainer/UnrealProject/wiki/KeyboardWidget)
 
 ## C++ Classes ##
 
