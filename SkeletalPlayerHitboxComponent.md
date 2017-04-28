@@ -1,6 +1,6 @@
 # SkeletalPlayerHitboxComponent #
 
-SkeletalPlayerHitboxComponent is a C++ Component class. It extends PlayerHitboxComponent. The Skeletal Player Hitbox system uses four cylinders to represent the player's body. These cylinders are interpolated such that the head cylinder moves with the VR headset and the pelvis cylinder follows the position of the headset but does not rotate with respect to the headset. The chest and abdomen are interpolated between each other and the head and pelvis.
+SkeletalPlayerHitboxComponent is a C++ Component class. It extends [PlayerHitboxComponent](https://github.com/Jedi-Trainer/UnrealProject/wiki/PlayerHitboxComponent). The Skeletal Player Hitbox system uses four cylinders to represent the player's body. These cylinders are interpolated such that the head cylinder moves with the VR headset and the pelvis cylinder follows the position of the headset but does not rotate with respect to the headset. The chest and abdomen are interpolated between each other and the head and pelvis.
 
 ## Public Methods ##
 
