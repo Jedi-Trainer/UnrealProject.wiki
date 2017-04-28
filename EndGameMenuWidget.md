@@ -9,7 +9,7 @@ The menu is arranged similarly to the main [MenuWidget](https://github.com/Jedi-
 ## Menu Sections and Buttons
 ### Main Section
 #### Save Score
-Sends the player to the Save Section (see below).
+Sends the player to the Save Section (see below). This button will disappear if the player has already saved their score.
 
 #### Toggle Button
 The toggle button is dependent on two things:
@@ -20,9 +20,18 @@ The toggle button is dependent on two things:
    * If so, the button will display "Your Score" and allow the player to see their score and the scores around them. The menu defaults to this display, which is why one of the two options above will be shown on the button at first.
 
 #### Restart
+Restarts the game without going back to the main menu.
 
 #### Quit to Main Menu
+Opens the [Main Menu](https://github.com/Jedi-Trainer/UnrealProject/wiki/MainMenu-Level) level.
 
 ### Save Section
+In the save section, the player will be presented with a text box and a keyboard. The player can type their name into the box and then save it to the leaderboard.
+
+***NOTE: As of this writing, the player must select the text box before using the keyboard. This is a bug and may be fixed upon final release, in which case, if you are reading this, we forgot to update the documentation. Sorry, Professor Adams.***
+
 #### Save Score
+Saves the score to the leaderboard (see the "Graph" section for details).
+
 #### Cancel
+Returns to the main section without saving the score.
