@@ -21,11 +21,13 @@ This sets/changes the text for the toggle button. **This should only be called a
 3. If the player is not on the leaderboard and the button says "Lowest Ten Scores", the text will change to "Top Ten Scores".
 4. If the player is not on the leaderboard and the button says "Top Ten Scores", the text will change to "Lowest Ten Scores".
 
-### SetPlayerScore
+### SetLeaderboard
+Set leaderboard checks which toggle text is currently showing, and then calls the corresponding dispatcher. ***This means that it must always be called BEFORE SetToggleText, since changing the text changes what this function returns.***
 
+### SetPlayerScore
+Sets the player score text to "Your Score" plus the score integer, which is passed in as a parameter. This method is called in VR_Pawn?
 ### SetPlayerScoreIndex
 
-### SetLeaderboard
 
 
 ## Menu Sections and Buttons
