@@ -45,5 +45,5 @@
 * LightsaberControllerComponent
 * PlayerControllerComponent
 * PlayerControllerManagerComponent
-* PlayerHitboxComponent
+* [PlayerHitboxComponent](https://github.com/Jedi-Trainer/UnrealProject/wiki/PlayerHitboxComponent)
 * SkeletalPlayerHitbox
