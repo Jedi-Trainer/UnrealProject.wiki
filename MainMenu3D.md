@@ -1,1 +1,1 @@
-# Filler
+MainMenu3D is a blueprint Actor class that contains the [MenuWidget](https://github.com/Jedi-Trainer/UnrealProject/wiki/MenuWidget) so that it can be displayed in a 3D space. 
