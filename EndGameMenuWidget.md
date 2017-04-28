@@ -12,10 +12,7 @@ Notable events:
 * OnPressed(ToggleButton): this calls SetToggleText to change the button text accordingly, and SetLeaderboard to change the leaderboard accordingly. See below for a description of how the toggle button works.
 * OnPressed(SaveButton): this sets the visibility of boxes accordingly, and calls the SpawnKeyboardDispatcher to spawn the keyboard. This is bound in [VR_GameMode](https://github.com/Jedi-Trainer/UnrealProject/wiki/VR_GameMode).
 * OnPressed(SavePanelSaveButton): This grabs the text from the PlayerName Text object and calls the PostNameDispatcher to post the name to the database. This is bound in [VR_GameMode](https://github.com/Jedi-Trainer/UnrealProject/wiki/VR_GameMode).
-* OnTextChanged(PlayerNameText): this checks the text in the PlayerName Text object after every character is entered, gets the substring, and sets it to a certain length. This prevents the player from entering huge strings. To change the max length, change the GetSubstring node Length property.
-
-
-
+* OnTextChanged(PlayerNameText): this checks the text in the PlayerName Text object after every character is entered, gets the substring, and sets it to a certain length. This prevents the player from entering huge strings. To change the max length, change the GetSubstring node Length parameter.
 
 ## Menu Sections and Buttons
 ### Main Section
