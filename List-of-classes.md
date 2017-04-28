@@ -23,8 +23,8 @@
 * EndGameMenuWidget
 * [MainMenu3D](https://github.com/Jedi-Trainer/UnrealProject/wiki/MainMenu3D)
 * [MainMenuWidget](https://github.com/Jedi-Trainer/UnrealProject/wiki/MenuWidget)
-* MenuGameMode
-* MenuVRPawn
+* [MenuGameMode](https://github.com/Jedi-Trainer/UnrealProject/wiki/MenuGameMode)
+* [MenuVRPawn](https://github.com/Jedi-Trainer/UnrealProject/wiki/MenuVRPawn)
 * PauseInteractiveMenu
 * PauseMenuWidget
 
