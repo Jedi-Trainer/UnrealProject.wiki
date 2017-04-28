@@ -48,4 +48,4 @@
 * PlayerControllerComponent
 * PlayerControllerManagerComponent
 * [PlayerHitboxComponent](https://github.com/Jedi-Trainer/UnrealProject/wiki/PlayerHitboxComponent)
-* SkeletalPlayerHitbox
+* [SkeletalPlayerHitbox](https://github.com/Jedi-Trainer/UnrealProject/wiki/SkeletalPlayerHitboxComponent)
