@@ -23,3 +23,4 @@ Lightsaber Color allows the player to pick a different lightsaber color. When a 
 A thank-you page. 
 
 ### Help
+Help displays the instructions and controls for the game. 
