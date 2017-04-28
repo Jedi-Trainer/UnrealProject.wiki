@@ -16,4 +16,4 @@ Gets the [VR_GameMode](https://github.com/Jedi-Trainer/UnrealProject/wiki/VR_Gam
 Gets the current level name and calls the Open Level node on that name, which effectively re-opens and restarts the level.
 
 ### Exit to Main Menu
-Calls the Open Level node on the Main Menu, which sends the player to that level.
+Calls the Open Level node on the [Main Menu](https://github.com/Jedi-Trainer/UnrealProject/wiki/MainMenu-Level), which sends the player to that level.
