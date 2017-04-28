@@ -9,6 +9,8 @@
 * ~~TatooineSkyboxActor~~
 * Test_Droid
 * TestPlayer
+* VR_Pawn
+* VR_GameMode
 
 ### Inherited ###
 
