@@ -6,6 +6,7 @@ The menu is arranged by Vertical Boxes on a Canvas Panel. Each section of the me
 
 ## Graph tab
 When the player presses a button, an OnPressed event is fired, which handles the logic for the button. OnPressed is used instead of OnClicked because OnClicked does not work in VR. After each OnPressed are two (in general) SetVisibility nodes. The first SetVisibility node sets the visibility of the new Vertical Box to visible so that the player can see it. The second SetVisibility node hides the previous menu section. This is what powers menu switching.   
+*NOTE:* There may be more objects that need to be set visible/invisible, such as the CurrentMap Text object, but we tried to keep it to just two Vertical Boxes for each visibility change.  
 
 ## Menu Sections
 ### Main
