@@ -25,10 +25,10 @@ This sets/changes the text for the toggle button. **This should only be called a
 Set leaderboard checks which toggle text is currently showing, and then calls the corresponding dispatcher. ***This means that it must always be called BEFORE SetToggleText, since changing the text changes what this function returns.***
 
 ### SetPlayerScore
-Sets the player score text to "Your Score" plus the score integer, which is passed in as a parameter. This method is called in VR_Pawn?
+Sets the player score text to "Your Score" plus the score of the player (an int), which is passed in as a parameter. This method is called in the [VR_GameMode](https://github.com/Jedi-Trainer/UnrealProject/wiki/VR_GameMode) SpawnEndGame method.
+
 ### SetPlayerScoreIndex
-
-
+Changes the color of the player score on the leaderboard to white and keep the rest of the scores yellow. It takes the index of the player score, sets all scores to yellow, and then changes the score at that index to white. This is called from the [3DEndGameMenuWidget](https://github.com/Jedi-Trainer/UnrealProject/wiki/3DEndGameMenuWidget).
 
 ## Menu Sections and Buttons
 ### Main Section
