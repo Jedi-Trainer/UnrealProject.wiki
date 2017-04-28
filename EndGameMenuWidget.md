@@ -13,8 +13,12 @@ Sends the player to the Save Section (see below).
 
 #### Toggle Button
 The toggle button is dependent on two things:
-1. If the player has made the leaderboard or not.
-   * If so, the button will display "Top Ten All Time" and allow the player to see 
+1. If the player has made the leaderboard.
+   * If so, the button will display "Top Ten All Time" and allow the player to see the top ten scores of all time.
+   * If not, the button will display "Bottom Ten All Time" and allow the player to see the lowest ten scores on the leaderboard.
+2. If the player has already pressed the toggle button.
+   * If so, the button will display "Your Score" and allow the player to see their score and the scores around them. The menu defaults to this display, which is why one of the two options above will be shown on the button at first.
+
 #### Restart
 
 #### Quit to Main Menu
