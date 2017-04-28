@@ -17,7 +17,7 @@ Difficulty is not yet implemented.
 Choose Map allows the player to pick a new area in which to play. The LevelName variable is set upon clicking one of the buttons, and this is passed to the OpenLevel node when the user presses Play.
 
 #### Lightsaber Color
-Lightsaber Color allows the player to pick a different lightsaber color. When a color button is pressed, the [JediTrainer GameInstance] will store the chosen color and then set it later on in the [Lightsaber_Blueprint].  
+Lightsaber Color allows the player to pick a different lightsaber color. When a color button is pressed, the [JediTrainerGameInstance](https://github.com/Jedi-Trainer/UnrealProject/wiki/JediTrainerGameInstance) will store the chosen color and then set it later on in the [Lightsaber_Blueprint].  
 
 #### Credits
 
