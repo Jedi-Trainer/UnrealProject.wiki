@@ -1,6 +1,6 @@
 ## Blueprints ##
 
-* Droid_BP
+* [Droid_BP](https://github.com/Jedi-Trainer/UnrealProject/wiki/Droid_BP)
 * FirstPersonProjectile
 * Lightsaber_Blueprint
 * ~~PlayerHitbox~~
