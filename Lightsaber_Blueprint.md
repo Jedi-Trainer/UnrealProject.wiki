@@ -33,3 +33,16 @@ Lightsaber_Blueprint is a Blueprint_Actor class that models the behavior of the 
 * isPaused - Boolean representing whether or not the blade is frozen.
 
 ### Events ###
+
+* BeginPlay - Get the saber color from the game instance. Get a reference to the VR Pawn.
+* Tick - If the saber is not paused and the delta is not 0, update the size of the blade. Otherwise, if the blade is on and the velocity exceeds the base swing rate, play a sound.
+* Hit - If the object hit is a projectile, call the event handler to increment the score and set the projectile to isDeflected.
+* TriggerPulled - If the player is not dead, call the event to toggle the saber and activate the controller rumble.
+* UpdateBlade - Use interpolate the scale of the blade between CONST_START_RATE and CONST_END_RATE with an alpha value of Alpha. If the blade is fully on or off, update the appropriate values.
+* ToggleSaber - Toggle the on state of the blade, bladeOn. Set an appropriate value of Delta as -1 * CONST_DELTA or 1 * CONST_DELTA. Play a lightsaber activation or deactivation sound.
+* StartPulse - Start the lightsaber hum sound.
+* StopPulse - Stop the lightsaber hum sound.
+* DeactivateSaber - Toggle the saber off. Used for when the player dies.
+* CheckDead - On death, fire the event to DeactivateSaber.
+* PauseSaber - Freeze the saber on pause.
+* UnpauseSaber - Unfreeze the saber.
