@@ -13,7 +13,26 @@ It is worth noting that the droid blueprint was one of our first Unreal blueprin
     * StaticMesh - The droid's 3D model. It is parented to 'muzzle' so that it visible moves to face the target point.
   * RotatingMovement - A rotating movement component that handles the rotation of the droid about the scene root. TODO Is this still in use?
 
+## Construction Script ##
+
+The Construction Script for Droid_BP binds the variables Rotation Rate, Pivot Translation, and Rotation in Local Space to the RotatingMovement component.
+
 ## Event Graph ##
+
+### Variables ###
+
+* Rotation Rate - Property bound to RotatingMovement.
+* Pivot Translation - Property bound to RotatingMovement.
+* Rotation in Local Space - Property bound to RotatingMovment.
+* Mesh - Unknown. Possible unnecessary declaration?
+* Random Time - Unknown. Possible unnecessary declaration?
+* VR_PawnReference - Reference to the VRPawn to prevent redundant look ups
+* TargetingOffsetVector - A random vector to add to the TargetVector to vary it so it is not facing directly at the target.
+* TargetVector - Vector to the target.
+* DroidPaused - Boolean representing whether or not the droid is in a paused state.
+* NextRotation - Rotator to update Rotation Rate to. (TODO Explain further)
+
+### Events ###
 
 * EventTick - Overrides base world tick. Called every frame. Linear interpolate the rotation of the 'DroidMesh' component towards the target vector, which should point towards a part of the player's body. Then update the target vector.
 
