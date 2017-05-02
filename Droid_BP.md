@@ -31,6 +31,10 @@ The Construction Script for Droid_BP binds the variables Rotation Rate, Pivot Tr
 * TargetVector - Vector to the target.
 * DroidPaused - Boolean representing whether or not the droid is in a paused state.
 * NextRotation - Rotator to update Rotation Rate to. (TODO Explain further)
+* Rotation Direction - Integer to store the sign (positive or negative) of the rotational speed.
+* Max Speed - The maximum rotational speed the droid can move at. It can be accessed publicly so that
+* Min Fire Rate - The minimum time between shots. Like Max Speed, it can be changed outside the droid for the purpose of modifying difficulty.
+* Max Fire Rate - The maximum time between shots. Like Max Speed, it can be changed outside the droid for the purpose of modifying difficulty.
 
 ### Events ###
 
