@@ -28,6 +28,7 @@ From this point, you can either open Jedi Trainer or
 ## Start a new VR Project
 This is constantly changing and these docs will likely be obsolete by the time you are reading this. Check the Unreal Docs for the most updated information. There is a brand new Virtual Reality option available for new projects, and you may want to look into that. As of May 2017, this tutorial uses a Mobile project:
 https://docs.unrealengine.com/latest/INT/Platforms/SteamVR/QuickStart/2/index.html
+
 This document works well with the following exceptions: 
 1. The MotionController components need to be children of the Scene component.
 2. If the static meshes don't show up in VR, try setting their collision to "No Collision."
