@@ -32,7 +32,7 @@ Follow these steps in order to troubleshoot the lighthouses not connecting or th
 1. Launch the Epic Games Launcher
 2. Click on Launch Unreal Engine
 
-From this point, you can either open Jedi Trainer or
+From this point, you can either open Jedi Trainer or...
 
 ## Start a new VR Project
 This is constantly changing and these docs will likely be obsolete by the time you are reading this. Check the [Unreal Docs](https://docs.unrealengine.com/latest/INT/) for the most updated information. There is a brand new Virtual Reality option available for new projects, and you may want to look into that. As of May 2017, this tutorial uses a Mobile project:
