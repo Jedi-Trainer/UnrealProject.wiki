@@ -1,0 +1,1 @@
+Find a way to initially check if the player is on the leaderboard. Set the appropriate variable in EndGameMenuWidget.
