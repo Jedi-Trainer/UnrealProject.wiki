@@ -4,6 +4,7 @@
 2. Plug the headset into the orange end of the box and plug the other end into the computer. 
 3. Launch SteamVR on the computer.
 4. In the popup box, click on the SteamVR dropdown and Run Room Setup. Room Scale is for walking around, Standing Room Only is for staying in one spot.
+
 Now you should be able to use the SteamVR menu on the Vive.
 
 ## Troubleshooting
@@ -21,6 +22,7 @@ Follow these steps in order to troubleshoot the lighthouses not connecting or th
 ## Open Unreal
 1. Launch the Epic Games Launcher
 2. Click on Launch Unreal Engine
+
 From this point, you can either open Jedi Trainer or
 
 ## Start a new VR Project
@@ -34,4 +36,5 @@ This document works well with the following exceptions:
 1. Make sure the game is launched with VR Preview.
 2. If controllers are not showing up, you may need to relaunch Unreal. If you are in Jedi Trainer, try the other controller as well.
 3. Make sure SteamVR is up and running before you launch Unreal.
+
 These are the only non-programming related issues we ran into. If something else is wrong, it is probably a bug in the code.
