@@ -8,13 +8,13 @@
 Now you should be able to use the SteamVR menu on the Vive.
 
 ## Notes
-You can quickly recalibrate the room by going to SteamVR->Settings->Developer->Quick Calibrate.
+* You can quickly recalibrate the room by going to SteamVR->Settings->Developer->Quick Calibrate.
 
-To hear the audio in both the headphones and the speakers:
+* To hear the audio in both the headphones and the speakers:
 1. The computer sound output should be set to Speakers: High Definition Audio Device
 2. In SteamVR->Settings->Audio, set Mirror audio to device: Speakers: High Definition Audio Device. Everything else in Audio should be set to Do not change device.
 
-We have found that shiny surfaces interfere with the Vive tracking. The sync cable will help a bit with this, but if this is being set up in the CS Lounge (aka Inner Sanctum), make sure both lighthouse tripods are in the carpeted area.
+* We have found that shiny surfaces interfere with the Vive tracking. The sync cable will help a bit with this, but if this is being set up in the CS Lounge (aka Inner Sanctum), make sure both lighthouse tripods are in the carpeted area.
 
 ## Troubleshooting
 Follow these steps in order to troubleshoot the lighthouses not connecting or the headset not turning on. Make sure it is still not working before moving on to the next step.
