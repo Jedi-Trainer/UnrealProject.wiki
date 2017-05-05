@@ -22,9 +22,16 @@ Follow these steps in order to troubleshoot the lighthouses not connecting or th
 1. Launch the Epic Games Launcher
 2. Click on Launch Unreal Engine
 From this point, you can either open Jedi Trainer or
-### Start a new VR Project
+
+## Start a new VR Project
 This is constantly changing and these docs will likely be obsolete by the time you are reading this. Check the Unreal Docs for the most updated information. There is a brand new Virtual Reality option available for new projects, and you may want to look into that. As of May 2017, this tutorial uses a Mobile project:
 https://docs.unrealengine.com/latest/INT/Platforms/SteamVR/QuickStart/2/index.html
 This document works well with the following exceptions: 
 1. The MotionController components need to be children of the Scene component.
 2. If the static meshes don't show up in VR, try setting their collision to "No Collision."
+
+## Troubleshooting
+1. Make sure the game is launched with VR Preview.
+2. If controllers are not showing up, you may need to relaunch Unreal. If you are in Jedi Trainer, try the other controller as well.
+3. Make sure SteamVR is up and running before you launch Unreal.
+These are the only non-programming related issues we ran into. If something else is wrong, it is probably a bug in the code.
