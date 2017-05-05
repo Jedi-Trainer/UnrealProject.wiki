@@ -1,2 +1,2 @@
-* Find a way to initially check if the player is on the leaderboard. Set the appropriate variable in EndGameMenuWidget.
+* Find a way to initially check if the player is on the leaderboard. Right now the player is always on the leaderboard. This assumes there are a limited number of records in the database. Set the appropriate variable in EndGameMenuWidget.
 * Change Score system to an array or dictionary. Right now it is just 10 text widgets.
