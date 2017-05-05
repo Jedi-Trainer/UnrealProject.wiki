@@ -1,5 +1,20 @@
 # Vive Setup
+## Basic Steps
+1. Put the two lighthouses on tripods facing each other.
+2. Plug the headset into the orange end of the box and plug the other end into the computer. 
+3. Launch SteamVR on the computer.
+4. In the popup box, click on the SteamVR dropdown and Run Room Setup. Room Scale is for walking around, Standing Room Only is for staying in one spot.
+Now you should be able to use the SteamVR menu on the Vive.
 
+## Troubleshooting
+Follow these steps in order to troubleshoot the lighthouses not connecting or the headset not turning on. Make sure it is still not working before moving on to the next step.
+1. If the lighthouses are not connecting (turning green), make sure they are on channels B and C by looking at the letter in the bottom left corner of the lighthouse. If not, press the button on the back of the lighthouse to change the channel. If that doesn't work, go to #3.
+2. If the headset is not turning on, reboot the headset by Going to SteamVR->Settings->Developer->Reboot Vive headset.
+3. Restart SteamVR. Go to SteamVR->Quit. Then relaunch SteamVR.
+4. If you are still having problems, quit SteamVR and Steam. To exit Steam, right click on the icon on the taskbar and click Exit. Then relaunch SteamVR.
+5. If the lighthouses still are not connecting, connect them manually by running the long sync cable between them.
+6. If all else fails, reboot the computer.
+7. If it's still not working, Google it.
 
 
 # Unreal Setup
