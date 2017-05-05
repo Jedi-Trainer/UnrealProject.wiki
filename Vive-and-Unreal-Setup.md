@@ -9,6 +9,7 @@ Now you should be able to use the SteamVR menu on the Vive.
 
 ## Notes
 You can quickly recalibrate the room by going to SteamVR->Settings->Developer->Quick Calibrate.
+
 To hear the audio in both the headphones and the speakers:
 1. The computer sound output should be set to Speakers: High Definition Audio Device
 2. In SteamVR->Settings->Audio, set Mirror audio to device: Speakers: High Definition Audio Device. Everything else in Audio should be set to Do not change device.
