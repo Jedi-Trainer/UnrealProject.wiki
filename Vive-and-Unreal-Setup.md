@@ -26,6 +26,12 @@ Follow these steps in order to troubleshoot the lighthouses not connecting or th
 6. If all else fails, reboot the computer.
 7. If it's still not working, Google it.
 
+If SteamVR won't launch, and you've rebooted the computer, try these steps taken from https://steamcommunity.com/app/250820/discussions/0/365163686064267713/.
+
+
+1. Delete everyting from C:\Program Files (x86)\Steam **EXCEPT** Steam.exe and folders "steamapps" and "userdata"
+2. Open steam.exe (this will trigger a force-update which downloads all necessary files and repairs everything)
+
 
 # Unreal Setup
 ## Open Unreal
