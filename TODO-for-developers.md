@@ -3,6 +3,7 @@
 * Make the lightsaber hurt the player when they hit themselves with it.
 * Make the player name textbox focus on open and keep focus when using space or underscore.
 * Add clear text button to keyboard.
+* Make DEL actually use the backspace function once Unreal fixes the bug (hopefully in version 4.16+).
 * Add particle trail behind lightsaber (the swoosh effect).
 * No explosion when projectile hits body and make a sound. Make projectile a C++ class to do this.
 * Droid should spawn in front of player.
