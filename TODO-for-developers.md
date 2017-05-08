@@ -5,3 +5,4 @@
 * Add clear text button to keyboard.
 * Add particle trail behind lightsaber (the swoosh effect).
 * No explosion when projectile hits body and make a sound. Make projectile a C++ class to do this.
+* Droid should spawn in front of player.
