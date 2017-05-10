@@ -9,14 +9,14 @@ The game mode has no components.
 
 ## Functions ##
 
-* ConstructionScript
-* SpawnEndGame
-* BindMenuRequest
-* TopTenRoute
-* BottomTenRoute
-* NearbyRoute
-* MakeMenuTransform
-* IncrementDifficultyLevel
+* SpawnEndGame(): Function called to bring up the end game menu.
+Pause the VR Pawn and the droid. Set the menu transform to face the player. Turn the menu on. Get the scores from the RequestHandler and pass them into the End Game Menu widget.
+* BindMenuRequest(): Binds route functions to end game menu dispatchers.
+* TopTenRoute(): Call the RequestHandler to execute a GET request to the top ten route.
+* BottomTenRoute(): Call the RequestHandler to execute a GET request to the bottom ten route.
+* NearbyRoute(): Call the RequestHandler to execute a GET request to the nearby route.
+* MakeMenuTransform(Height Factor, Distance Factor): Takes two float values for the scale of the menu. Computes a transform for the menu using the player's location and rotation to ensure the menu is facing the player.
+* IncrementDifficultyLevel(): Function called to increase the difficulty level. Plays a sound, then increments the difficulty level and recalculates droid variables as functions of the difficulty. This function should be called once at the start of the game to set the initial variables, which also means that level should be initialized to 0.
 
 ## Variables ##
 
