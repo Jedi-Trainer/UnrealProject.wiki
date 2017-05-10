@@ -40,3 +40,7 @@ The game mode has no components.
 
 ## Event Graph ##
 
+* BeginPlay: VR_GameMode has an unusually long begin play event. It spawns the actors for the menu and the droid and binds all relevant event handlers for anything which needs to be handled through the gamemode class.
+* OnUserEnterString: Event bound to EndGameMenuWidget PostNameDispatcher. Has a username string as a parameter. It takes the user data from the end game menu and fires a Post request through the RequestHandler.
+* OnCreateKeyboard: Event bound to SpawnKeyboardDispatcher in End Game Menu Widget. Places the keyboard in front of the end game menu widget.
+* 
