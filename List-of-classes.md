@@ -10,7 +10,7 @@
 * Test_Droid
 * TestPlayer
 * [VR_Pawn](https://github.com/Jedi-Trainer/UnrealProject/wiki/VR_Pawn)
-* [VR_GameMode]((https://github.com/Jedi-Trainer/UnrealProject/wiki/VR_GameMode)
+* [VR_GameMode](https://github.com/Jedi-Trainer/UnrealProject/wiki/VR_GameMode)
 
 ### Inherited ###
 
