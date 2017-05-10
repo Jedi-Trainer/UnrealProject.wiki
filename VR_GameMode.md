@@ -44,3 +44,9 @@ The game mode has no components.
 * OnUserEnterString: Event bound to EndGameMenuWidget PostNameDispatcher. Has a username string as a parameter. It takes the user data from the end game menu and fires a Post request through the RequestHandler.
 * OnCreateKeyboard: Event bound to SpawnKeyboardDispatcher in End Game Menu Widget. Places the keyboard in front of the end game menu widget.
 * ReceiveScores: Event bound to ReceivedScoreRecordsEvent in RequestHandler. It gets the records out of the RequestHandler and passes them into the 3DEndGameWidget.
+* OnScoreChanged: Event bound to OnScoredChanged (event dispatcher) in VR Pawn. When the score is changed, check if the score is a multiple of 15 and if it is, increment the level and adjust the appropriate variables.
+* MotionController(R) TRigger: Event which handles trigger input from the controller. It starts the droid movement and fires the trigger in VRPawn.
+* MotionController(R) Grip: Event which handles grip input from the controller. It calls a function in VRPawn.
+* MotionController(R) Shoulder: Event which handles should button input from the controller. It pauses and unpauses the game.
+* Pause: Event fired when the game is paused.
+* Unpause
