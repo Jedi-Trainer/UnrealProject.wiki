@@ -6,10 +6,10 @@
 * DefaultSceneRoot
   * Scene
     * Camera
-      * Score
-        * ScoreLabel
-      * Health
-        * HealthLabel
+      * Score: A HUD text element displaying the current score.
+        * ScoreLabel: A label above the score that displays "Score".
+      * Health: A HUD text element displaying the current health.
+        * HealthLabel: A label above the health that displays "Health".
       * SkeletalPlayerHitbox: An instance of [SkeletalPlayerHitboxComponent](https://github.com/Jedi-Trainer/UnrealProject/wiki/SkeletalPlayerHitboxComponent).
     * Capsule
     * ControllerL
