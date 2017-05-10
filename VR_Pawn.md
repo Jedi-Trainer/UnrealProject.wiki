@@ -29,11 +29,10 @@
 ### Events
 * Event BeginPlay: At the beginning of play, cast the Lightsaber Blueprint child component to a [Lightsaber_Blueprint](https://github.com/Jedi-Trainer/UnrealProject/wiki/Lightsaber_Blueprint) and store in Saber. Then bind Saber's HitProjectileDispatcher to the event SetScore.
   * SetScore: Delegate bound to HitProjectileDispatcher in Saber. Increments the score and calls the event dispatcher OnScoreChanged.
-* Event Tick
+* Event Tick: Update the score text and health text, then check for a death condition and end the game if needed.
 * MotionController (R) Thumbstick: Allows the player to interact with the menu by pressing the controller thumbpad.
 * TriggerPulled: If the VR_Pawn is paused, it will allow the player to interact with a menu via pulling the trigger. If the VR_Pawn is not paused, it will call Trigger Pulled on the [Lightsaber_Blueprint](https://github.com/Jedi-Trainer/UnrealProject/wiki/Lightsaber_Blueprint), which toggles the lightsaber on and off.
 * PauseVRPawn: Called when the game is paused. Calls Pause Saber to turn of the lightsaber and turns off the HUD.
 * UnpauseVRPawn: Called when the game is unpaused. Calls Unpause Saber to turn on the lightsaber and turns on the HUD.
 * GripButtonPressed: Currently disconnected and not in use. When connected, controls the lightsaber color. We found that it was too easy to bump while playing, so we disconnected it.
 
-## Functions
