@@ -12,6 +12,8 @@ When the player presses a button, an OnPressed event is fired, which handles the
 ### Main
 Main is the home screen of the menu. It contains the main gameplay buttons, such as Play, Settings, and Help. 
 
+#### Play with intro
+
 #### Play
 When the player presses the Play button, the MenuWidget calls the OpenLevel node and passes the LevelName variable to that node. 
 
