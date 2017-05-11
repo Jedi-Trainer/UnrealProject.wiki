@@ -28,9 +28,6 @@ Quits the game by calling the Quit Game node.
 ### Settings
 The settings button will display the Settings Vertical Box, which has the options for the player.
 
-#### Difficulty
-Difficulty is not yet implemented.
-
 #### Choose Map
 Choose Map allows the player to pick a new area in which to play. The LevelName variable is set upon clicking one of the buttons, and this is passed to the OpenLevel node when the user presses Play.
 
