@@ -7,3 +7,4 @@
 * Add particle trail behind lightsaber (the swoosh effect).
 * No explosion when projectile hits body and make a sound. Make projectile a C++ class to do this.
 * Droid should spawn in front of player.
+* Change the MediaPlaylist object to be a simple MediaPlayer object in the MovieScreen Blueprint class. 
