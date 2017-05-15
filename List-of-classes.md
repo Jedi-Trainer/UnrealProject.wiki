@@ -1,7 +1,7 @@
 ## Blueprints ##
 
 * [Droid_BP](https://github.com/Jedi-Trainer/UnrealProject/wiki/Droid_BP)
-* [FirstPersonProjectile](https://github.com/Jedi-Trainer/UnrealProject/wiki/FirstPersonProjectile)
+* [DroidProjectile](https://github.com/Jedi-Trainer/UnrealProject/wiki/DroidProjectile)
 * [Lightsaber_Blueprint](https://github.com/Jedi-Trainer/UnrealProject/wiki/Lightsaber_Blueprint)
 * [MovieScreen](https://github.com/Jedi-Trainer/UnrealProject/wiki/MovieScreen)
 * ~~PlayerHitbox~~
