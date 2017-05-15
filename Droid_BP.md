@@ -40,7 +40,7 @@ The Construction Script for Droid_BP binds the variables Rotation Rate, Pivot Tr
 * EventTick - Overrides base world tick. Called every frame. Linear interpolate the rotation of the 'DroidMesh' component towards the target vector, which should point towards a part of the player's body. Then update the target vector.
 
 * InitDroid - An event fired to initialize the droid after the game starts. It enables input for debug controls, gets a reference to the player pawn, and begins the firing and rotation timers.
-* Fire - An event which spawns a projectile at the projectile spawn point and plays a sound.
+* Fire - An event which spawns a [projectile](https://github.com/Jedi-Trainer/UnrealProject/wiki/DroidProjectile) at the projectile spawn point and plays a sound.
 * StartFiringTimer - An event which begins the firing timer that calls "Fire()" at a random interval between 0.5 and 2 seconds.
 * StartRotationTimer - An event which begins the rotation timer. The rotation timer loops at a random interval between 0.5 and 2 seconds. It calls the event ChangeRotationalSpeed, which selects a random direction and speed and applies it to the rotation rate, with angle constraints.
 * PauseDroid - Stops the movement and firing of the droid. It is no longer used for the pause menu because Unreal engine is paused, however it is still necessary for the endgame.
