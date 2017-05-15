@@ -1,3 +1,4 @@
+# Leaderboard
 The leaderboard is hosted on Heroku: http://jeditrainer.herokuapp.com/ . 
 
 This was a final project for Professor Vander Linden's CS-336 Web Development course. It is built on the MERN stack technologies:
