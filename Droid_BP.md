@@ -34,6 +34,7 @@ The Construction Script for Droid_BP binds the variables Rotation Rate, Pivot Tr
 * Max Speed - The maximum rotational speed the droid can move at. It can be accessed publicly so that the game mode can modify the droid's speed as the player's score increases.
 * Min Fire Rate - The minimum time between shots. Like Max Speed, it can be changed outside the droid for the purpose of modifying difficulty.
 * Max Fire Rate - The maximum time between shots. Like Max Speed, it can be changed outside the droid for the purpose of modifying difficulty.
+* Projectile Speed - The initial velocity of spawned projectiles. Like Max Speed, it can be changed outside the droid for the purpose of modifying difficulty.
 
 ### Events ###
 
