@@ -5,5 +5,5 @@ Welcome to the Jedi Trainer wiki!
 ## Resources ##
 [Vive and Unreal Setup and Troubleshooting](https://github.com/Jedi-Trainer/UnrealProject/wiki/Vive-and-Unreal-Setup)
 
-## Future Improvements##
+## Future Improvements ##
 [TODO for developers](https://github.com/Jedi-Trainer/UnrealProject/wiki/TODO-for-developers)
