@@ -15,11 +15,11 @@
 
 ### Inherited ###
 
-* MenuControllerComponent
+* [MenuControllerComponent](https://github.com/Jedi-Trainer/UnrealProject/wiki/VR_GameMode)
 
 ### TestBlueprints ###
 
-* TestControllerManager
+* [TestControllerManager](https://github.com/Jedi-Trainer/UnrealProject/wiki/TestControllerManager)
 
 ## Menu ##
 
