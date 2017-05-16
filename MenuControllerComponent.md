@@ -1,6 +1,6 @@
 # MenuControllerComponent #
 
-MenuControllerComponent is a Blueprint component class that models the player's pointer on the pause menu. It extends the C++ class[PlayerControllerComponent](https://github.com/Jedi-Trainer/UnrealProject/wiki/PlayerControllerComponent). 
+MenuControllerComponent is a Blueprint component class that models the player's pointer on the pause menu. It extends the C++ class [PlayerControllerComponent](https://github.com/Jedi-Trainer/UnrealProject/wiki/PlayerControllerComponent). 
 
 MenuControllerComponent needs to be a Blueprint class rather than a C++ class because it has a sub-component WidgetInteractionComponent object that can only be instantiated in Blueprints.
 
