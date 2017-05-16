@@ -3,9 +3,9 @@
 PlayerControllerManagerComponent is a component intended to be attached to a player's right or left controller which supports pause menu controls and a modular controller switching system. This class was never fully implemented in JediTrainer but remains as an example of object oriented Unreal programming for future projects.
 
 ## Public Methods ##
-PressTrigger() - Pulls the trigger on the currently active controller mode.
-PressGrip() - Presses the grip button on the currently active controller mode.
-SetMenuMode(bool isMenu) - Sets whether or not to use the menu controller
+* PressTrigger() - Pulls the trigger on the currently active controller mode.
+* PressGrip() - Presses the grip button on the currently active controller mode.
+* SetMenuMode(bool isMenu) - Sets whether or not to use the menu controller
 
 ## Public Properties ##
 
