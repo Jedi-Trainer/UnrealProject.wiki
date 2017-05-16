@@ -46,7 +46,7 @@
 * [CylinderComponent](https://github.com/Jedi-Trainer/UnrealProject/wiki/CylinderComponent)
 * [JediTrainerGameInstance](https://github.com/Jedi-Trainer/UnrealProject/wiki/JediTrainerGameInstance)
 * LightsaberControllerComponent
-* PlayerControllerComponent
+* [PlayerControllerComponent](https://github.com/Jedi-Trainer/UnrealProject/wiki/PlayerControllerComponent)
 * [PlayerControllerManagerComponent](https://github.com/Jedi-Trainer/UnrealProject/wiki/PlayerControllerManagerComponent)
 * [PlayerHitboxComponent](https://github.com/Jedi-Trainer/UnrealProject/wiki/PlayerHitboxComponent)
 * [SkeletalPlayerHitbox](https://github.com/Jedi-Trainer/UnrealProject/wiki/SkeletalPlayerHitboxComponent)
